@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kaza Namazım Pro</string>
+    <string name="widget_description">Toplam kaza namazı borcunuzu ana ekranda görün.</string>
+    <string name="widget_chart_description">Kaza borçlarınızın dağılımını grafik olarak takip edin.</string>
+</resources>
